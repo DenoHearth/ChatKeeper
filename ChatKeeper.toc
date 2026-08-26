@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: |cff30cc30Chat|r|cffffcc00Keeper|r
+## Notes: Keeps your chat frames' history across /reload and logout. Saved per character.
+## Author: Deniz
+## Version: 1.0.0
+## SavedVariablesPerCharacter: ChatKeeperDB
+
+ChatKeeper.lua
