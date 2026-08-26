@@ -2,12 +2,14 @@
 
 Keeps your chat frames' history across /reload and logout. Saved per character.
 
+[![Latest release](https://img.shields.io/github/v/release/DenoHearth/ChatKeeper?label=download&style=for-the-badge)](https://github.com/DenoHearth/ChatKeeper/releases/latest)
+
 A World of Warcraft 3.3.5a addon, written for the [Project Ascension](https://ascension.gg) client (realm *Vol'jin — Conquest of Azeroth*).
 
 ## Install
 
-1. Download this repository (**Code → Download ZIP**, or clone it).
-2. Put the `ChatKeeper` folder into your client's `Interface\AddOns\` directory.
+1. Download the zip from the [latest release](https://github.com/DenoHearth/ChatKeeper/releases/latest).
+2. Extract the `ChatKeeper` folder into your client's `Interface\AddOns\` directory.
 3. Restart the client, or type `/reload` if it is already running.
 
 ## Commands
